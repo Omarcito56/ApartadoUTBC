@@ -1,0 +1,160 @@
+
+
+h2{
+    text-align: center;
+    padding-top: .5em;
+    padding-bottom: 1.5em;
+}
+
+.contenedor_estadistica{
+    text-align: center;
+    border: solid #DEE75B .2em;
+    border-radius: .5em;
+    padding: 2em;
+    color: #DEE75B;
+    background-color: #112236;
+}
+
+.titulo_estadistica{
+    
+    font-weight:bold;
+    font-size: 1.3em;
+}
+
+.label_estadistica{
+    font-size: 4em;
+    padding-top: .3em;
+}
+
+.label_ventas{
+    font-size: 2em;
+    padding-top: 1em;
+}
+
+.label_curso{
+    padding-top: 1em;
+    font-size: 2.1em;
+    font-weight: bold;
+    color: #DEE75B;
+    text-align: center;
+}
+
+.div_cursoMasVendido{
+    background-color: #112236;
+    border: solid #DEE75B .2em;
+    border-radius: .5em;
+}
+
+#cursoMasVendido{
+    font-size: 1.8em;
+    text-align: center;
+    color: white;
+    /*text-shadow: -1px 0 #DEE75B, 0 2px #DEE75B, 2px 0 #DEE75B, 0 -1px #DEE75B;*/
+    font-family: 'Times New Roman', serif;
+    font-style: italic;
+}
+
+.divider {
+  display: flex;
+  
+  &:before,
+  &:after {
+    content: "";
+    flex: 1;
+  }
+}
+
+/*Base line*/
+.line {
+  align-items: center;
+  margin: 1em -1em;
+  
+  &:before,
+  &:after {
+    height: 1px;
+    margin: 0 1em;
+  }
+}
+
+
+  .one-line {
+    &:before,
+    &:after {
+      background: black;
+    }
+  }
+
+  .razor {
+    &:before,
+    &:after {
+      box-shadow: 0 0.5px 0 black; // Chrome
+      // border-bottom: 0.5px solid black; // Safari
+    }
+  }
+
+  .double-razor {
+    &:before,
+    &:after {
+      height: 3px;
+      box-shadow: // Chrome
+        0 -0.5px 0 black,
+        0 0.5px 0 black;
+      // border: solid black; // Safari
+      border-width: 0;
+    }
+  }
+
+	.glow {
+    &:before,
+    &:after {
+      height: 6px;
+      -webkit-filter: blur(5px);
+      border-radius: 5px;
+    }
+    
+    &:before {
+      background: linear-gradient(to right, #2b8dff, #eafa02);
+    }
+    
+    &:after {
+      background: linear-gradient(to left, #2b8dff, #eafa02);
+    }
+  }
+
+/* Gradients*/
+.gradient {
+  align-items: stretch;
+  margin: 1em 0;
+  height: 2em;
+  line-height: 2em;
+  color: white;
+  background: black;
+  
+  &:before {
+    background: linear-gradient(to right, white, black);
+  }
+  
+  &:after {
+    background: linear-gradient(to left, white, black);
+	}
+}
+
+ /*Ribbon thing*/
+.donotcross {
+  overflow: hidden;
+  align-items: center;
+  background: hsl(50, 100%, 50%);
+  color: black;
+  height: 2em;
+  line-height: 2em;
+	
+  &:before,
+  &:after {
+    background: white;
+    padding: 50px 0;
+    height: 0;
+    transform: rotate(45deg);
+  }
+}
+
+

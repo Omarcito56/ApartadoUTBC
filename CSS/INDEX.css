@@ -1,0 +1,63 @@
+#div_background{
+    background-image: url("../MEDIA/DALL·E-2024-01-22-12.51.jpg");
+    width: 100%;
+    height: auto;
+    background-repeat: no-repeat;
+}
+
+h1{
+    margin-bottom: 0;
+}
+
+#titulos{
+    margin-top: 1em;
+}
+
+#formulario{
+    border: 1px solid #DEE75B;
+    border-radius: 1em;
+    margin-top: 5em;
+    margin-bottom: 13em;
+    background-color: #112236;
+    color: #DEE75B;
+}
+
+#imagen-titulos{
+    padding: 2em;
+}
+
+#img_responsiva{
+    max-width: 40%;
+    height: auto;
+}
+
+h3{
+    margin: 1em;
+}
+
+#form_input{
+    padding-left: 5em;
+    padding-right: 5em;
+    padding-top: .5em;
+    padding-bottom: .5em;
+}
+
+#btn_login{
+    margin-top: 1em;
+    margin-bottom: 2em;
+    color: #DEE75B;
+    border: 2px solid #DEE75B;
+}
+
+#btn_login:hover{
+    background-color: #DEE75B;
+    color: white;
+    font-weight: bold;
+}
+
+#footer{
+    padding-top: 1em;
+    color: white;
+    background-color: #112236;
+    text-align: right;
+}
